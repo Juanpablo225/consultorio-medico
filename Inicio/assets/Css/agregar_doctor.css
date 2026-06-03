@@ -1,0 +1,201 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   GENERAL
+========================= */
+
+body{
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+}
+
+/* =========================
+   TITULO
+========================= */
+
+h2{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 26px;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+
+.nuevo_usuario{
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+
+.nuevo_usuario form{
+
+    width: 100%;
+
+    max-width: 850px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+
+    padding: 25px;
+
+    display: flex;
+
+    gap: 25px;
+}
+
+/* =========================
+   COLUMNAS
+========================= */
+
+.parte1,
+.parte2{
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+/* =========================
+   LABELS
+========================= */
+
+.nuevo_usuario label{
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+
+    color: #444;
+
+    font-size: 14px;
+}
+
+/* =========================
+   INPUTS Y SELECT
+========================= */
+
+.nuevo_usuario input,
+.nuevo_usuario select{
+
+    width: 100%;
+
+    padding: 9px;
+
+    border-radius: 6px;
+
+    border: 1px solid #ccc;
+
+    outline: none;
+
+    transition: 0.3s;
+
+    margin-bottom: 12px;
+
+    font-size: 14px;
+}
+
+.nuevo_usuario input:focus,
+.nuevo_usuario select:focus{
+
+    border-color: #2fb4cc;
+
+    box-shadow: 0 0 5px rgba(47,180,204,0.4);
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.parte2 button{
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-top: 6px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+/* =========================
+   BOTON GUARDAR
+========================= */
+
+.parte2 button[type="submit"]{
+
+    background: #2fb4cc;
+
+    color: white;
+}
+
+.parte2 button[type="submit"]:hover{
+
+    background: #2396aa;
+}
+
+/* =========================
+   BOTON CANCELAR
+========================= */
+
+.parte2 button[type="reset"]{
+
+    background: #ccc;
+
+    color: #333;
+}
+
+.parte2 button[type="reset"]:hover{
+
+    background: #b5b5b5;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 900px){
+
+    .nuevo_usuario form{
+
+        flex-direction: column;
+    }
+
+}

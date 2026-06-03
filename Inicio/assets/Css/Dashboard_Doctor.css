@@ -1,0 +1,128 @@
+
+/* =========================
+   ESTILO GENERAL
+========================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #f4f6f9;
+}
+
+/* =========================
+   TÍTULO
+========================= */
+.titulo{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* =========================
+   CONTENEDOR TABLA
+========================= */
+.tabla-container{
+    width: 90%;
+    max-width: 1000px;
+    max-height: 500px;
+
+    overflow-y: auto;
+
+    margin: 30px auto;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   TABLA
+========================= */
+.tabla{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+.encabezado th{
+    background: #2fb4cc;
+    color: white;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 10;
+
+    padding: 15px;
+
+    font-size: 16px;
+}
+
+/* =========================
+   FILAS
+========================= */
+.fila td{
+    padding: 14px;
+    border-bottom: 1px solid #e5e5e5;
+    color: #333;
+    background: white;
+}
+
+/* HOVER */
+.fila tr:hover td{
+    background: #f1f9fc;
+    transition: 0.2s;
+}
+
+/* =========================
+   SCROLL PERSONALIZADO
+========================= */
+.tabla-container::-webkit-scrollbar{
+    width: 10px;
+}
+
+.tabla-container::-webkit-scrollbar-track{
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.tabla-container::-webkit-scrollbar-thumb{
+    background: #2fb4cc;
+    border-radius: 10px;
+}
+
+.tabla-container::-webkit-scrollbar-thumb:hover{
+    background: #2396aa;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media(max-width: 768px){
+
+    .tabla-container{
+        width: 95%;
+    }
+
+    .titulo{
+        font-size: 24px;
+    }
+
+    .encabezado th,
+    .fila td{
+        padding: 10px;
+        font-size: 14px;
+    }
+}

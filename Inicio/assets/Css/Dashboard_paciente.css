@@ -1,0 +1,132 @@
+/* =========================
+   GENERAL
+========================= */
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+}
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
+
+.fondo{
+    padding: 30px;
+}
+
+/* =========================
+   TITULO
+========================= */
+
+.titulo{
+    text-align: center;
+    color: #1e3a5f;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+/* =========================
+   TABLA
+========================= */
+
+.tabla_historial{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   ENCABEZADOS
+========================= */
+
+.tabla_historial thead{
+    background: #2fb4cc;
+    color: white;
+}
+
+.tabla_historial th{
+    padding: 15px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* =========================
+   FILAS
+========================= */
+
+.tabla_historial td{
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #e5e5e5;
+    color: #333;
+}
+
+/* efecto hover */
+
+.tabla_historial tbody tr:hover{
+    background: #f1f5ff;
+    transition: 0.2s;
+}
+
+/* =========================
+   ESTADOS
+========================= */
+
+/* pendiente */
+
+.estado-pendiente{
+    background: #fff3cd;
+    color: #856404;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* confirmada */
+
+.estado-confirmada{
+    background: #d4edda;
+    color: #155724;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* cancelada */
+
+.estado-cancelada{
+    background: #f8d7da;
+    color: #721c24;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width: 768px){
+
+    .tabla_historial{
+        font-size: 14px;
+    }
+
+    .tabla_historial th,
+    .tabla_historial td{
+        padding: 10px;
+    }
+
+    .titulo{
+        font-size: 24px;
+    }
+
+}

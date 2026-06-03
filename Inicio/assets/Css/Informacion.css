@@ -1,0 +1,100 @@
+body{
+ margin:0;
+    font-family:Arial;
+}
+/**************************************************************************************/
+
+h1 {
+    text-align: center;
+    color: #0056b3;
+}
+h2 {
+    text-align: center;
+    color: #0056b3;
+}
+h3 {
+    text-align: center;
+    color: #0056b3;
+}
+
+.seccion-1{
+    margin-left:80px ;
+    margin-right: 80px;
+    align-items: center;
+    
+
+}
+
+
+.seccion-1 .descripcion {
+   
+    box-shadow: 10;
+
+text-align: center;
+color: rgb(16, 16, 16);
+}
+
+.seccion-2{
+   
+ display: flex;
+    flex-direction: column; /* uno debajo del otro */
+    align-items: center;    /* centra horizontalmente */  
+     gap: 30px;
+     background-color: grey;
+     border-radius: 8px;
+  
+}
+
+
+
+.seccion-2 .Titulo_videos{
+    
+    color: rgb(236, 243, 243);
+    align-items: center;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+
+
+}
+
+
+
+.video {
+     display: flex;
+    align-items: center; /* alinea verticalmente */
+    gap: 200px; /* espacio entre elementos */
+    border-radius: 8px;
+}
+
+
+
+
+ .video  .video_formato {
+width: 650px;
+height: 400px;
+border-radius: 8px;
+
+}
+
+
+.seccion-3{
+  margin-left:50px ;
+    margin-right: 50px;
+    align-items: center;
+}
+.seccion-3 .presentacion{
+    width: 100%;
+    height: 600px;
+    border-radius: 8px;
+}
+
+
+/**************************************************************************************/
+
+
+
+
+
+
+
